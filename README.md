@@ -1,4 +1,5 @@
 ## Hi there, I'm Isa :)
+<img width="39" height="41" alt="3958-computer" src="https://github.com/user-attachments/assets/f63d6054-522d-49b4-9d8e-aa6880d7956e" />
 
 I’m a software engineering graduate based in Costa Rica
 
